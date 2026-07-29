@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎯 Number Guessing Game</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🎯 Number Guessing Game</h1>
+        <p class="subtitle">
+            Guess the secret number between <strong>1</strong> and <strong>100</strong>.
+        </p>
+
+        <!-- Difficulty -->
+        <div class="difficulty">
+            <label for="difficulty">Difficulty:</label>
+            <select id="difficulty">
+                <option value="easy">Easy (1-50)</option>
+                <option value="medium" selected>Medium (1-100)</option>
+                <option value="hard">Hard (1-500)</option>
+            </select>
+        </div>
+
+        <!-- Score Board -->
+        <div class="score-board">
+
+            <div class="card">
+                <h3>Attempts</h3>
+                <span id="attempts">0</span>
+            </div>
+
+            <div class="card">
+                <h3>Score</h3>
+                <span id="score">100</span>
+            </div>
+
+            <div class="card">
+                <h3>High Score</h3>
+                <span id="highScore">0</span>
+            </div>
+
+            <div class="card">
+                <h3>Time</h3>
+                <span id="timer">00:00</span>
+            </div>
+
+        </div>
+
+        <!-- Guess Input -->
+        <div class="guess-box">
+
+            <input
+                type="number"
+                id="guessInput"
+                placeholder="Enter your guess"
+                min="1"
+            >
+
+            <button id="guessBtn">
+                Guess
+            </button>
+
+        </div>
+
+        <!-- Message -->
+        <div id="message" class="message">
+            Start guessing...
+        </div>
+
+        <!-- Previous Guesses -->
+        <div class="history">
+            <h3>Previous Guesses</h3>
+            <p id="previousGuesses">None</p>
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+
+            <button id="restartBtn">
+                🔄 Restart Game
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
